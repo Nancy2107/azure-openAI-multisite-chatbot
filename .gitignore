@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Playwright browser binaries
+playwright/.cache/
+playwright/python/.cache/
+.playwright/
+
+# macOS
+.DS_Store
+
+# VSCode project settings
+.vscode/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Logs
+*.log
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+*.spec
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Render build logs or deployment artifacts
+render.yaml
+
+#Docker
+*.tar
+*.dockerfile
+docker-compose.yml
